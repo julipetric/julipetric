@@ -5,7 +5,8 @@ Paraná, Entre Ríos, Argentina · Open to fully remote roles
 
 [LinkedIn](https://www.linkedin.com/in/julianpetric/) ·
 [Email](mailto:julipetric@gmail.com) ·
-[Résumé (PDF)](https://drive.google.com/file/d/1ymskCoatgbuDebZIfzIQ5SsdDAZPfqv7/view?usp=sharing)
+[Résumé (PDF)](https://drive.google.com/file/d/1ymskCoatgbuDebZIfzIQ5SsdDAZPfqv7/view?usp=sharing) ·
+[www.julianpetric.dev](www.julianpetric.dev)
 
 Software engineer with 7+ years building and shipping web and mobile products end to end,
 from product definition to production. At **Mercado Libre** I built frontend platforms used
